@@ -51,21 +51,7 @@ export default function Home() {
           <div className="hero__scroll" aria-hidden="true"><i /></div>
         </section>
 
-        <div className="marquee">
-          <p className="sr-only">{STRIP.map((s) => s.text).join(', ')}</p>
-          <div className="marquee__track" aria-hidden="true">
-            {[0, 1, 2, 3].map((copy) => (
-              <Fragment key={copy}>
-                {STRIP.map((s) => (
-                  <span className="marquee__item" key={`${copy}-${s.text}`}>
-                    <span className={s.accent ? 'is-accent' : undefined}>{s.text}</span>
-                    <b className="qtail" />
-                  </span>
-                ))}
-              </Fragment>
-            ))}
-          </div>
-        </div>
+        <Marquee />
 
         {/* ---------- 01 Problem ---------- */}
         <section className="problem" id="problem" data-scene="1" data-x="0" data-tilt="0.05" data-scale="1.05" data-opacity="0.55" data-scan="0">
@@ -209,6 +195,8 @@ export default function Home() {
           </div>
         </section>
 
+        <Marquee />
+
         {/* ---------- 06 Your AI, on your terms ---------- */}
         <section className="terms" id="cost-security" data-scene="3" data-x="0.5" data-tilt="0.42" data-scale="1.1" data-opacity="0.55" data-scan="0" data-x-mobile="0" data-opacity-mobile="0.3">
           <div className="container">
@@ -344,5 +332,26 @@ export default function Home() {
         </div>
       </footer>
     </>
+  );
+}
+
+/** Scrolling keyword strip (v1 marquee), used after the hero and after the Agents section. */
+function Marquee() {
+  return (
+    <div className="marquee">
+      <p className="sr-only">{STRIP.map((s) => s.text).join(', ')}</p>
+      <div className="marquee__track" aria-hidden="true">
+        {[0, 1, 2, 3].map((copy) => (
+          <Fragment key={copy}>
+            {STRIP.map((s) => (
+              <span className="marquee__item" key={`${copy}-${s.text}`}>
+                <span className={s.accent ? 'is-accent' : undefined}>{s.text}</span>
+                <b className="qtail" />
+              </span>
+            ))}
+          </Fragment>
+        ))}
+      </div>
+    </div>
   );
 }
