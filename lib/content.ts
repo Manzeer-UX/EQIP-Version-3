@@ -1,7 +1,16 @@
 /* All page copy, from "EQIP Website Script — Messaging & Taglines".
    Headline syntax (see <Split>): `|` = line break, `*…*` = accent colour. */
 
-export const CTA = { label: 'Talk to an Expert', href: '#contact' };
+export const CTA = { label: 'Talk to an Expert', href: '#demo' };
+
+/** "Request a Demo" popup, opened by every CTA link to #demo. */
+export const DEMO = {
+  title: 'Request a Demo',
+  subtitle: 'Share your details and our team will connect with you.',
+  successTitle: 'Thank you.',
+  successText: 'Your request is in. One of our team will be in touch shortly.',
+  errorText: 'Something went wrong. Please try again.',
+};
 
 export const NAV_LINKS = [
   { label: 'What We See', href: '#what-we-see' },

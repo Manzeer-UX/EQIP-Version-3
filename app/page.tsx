@@ -1,6 +1,7 @@
 import { Fragment } from 'react';
 import Nav from '@/components/Nav';
 import PageEffects from '@/components/PageEffects';
+import DemoModal from '@/components/DemoModal';
 import { EstateCanvas, HorizontalTrack, Question, Story, TiltCard, Trail } from '@/components/Interactive';
 import { Button, Eyebrow, Highlight, Split } from '@/components/Text';
 import { ArtCapture, ArtCost, ArtDiscover, ArtEvolve, ArtHedge, ArtProtect, ArtSecurity } from '@/components/Art';
@@ -21,6 +22,7 @@ export default function Home() {
   return (
     <>
       <PageEffects />
+      <DemoModal />
 
       <div className="loader" aria-hidden="true">
         {/* eslint-disable-next-line @next/next/no-img-element */}

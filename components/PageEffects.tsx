@@ -26,6 +26,7 @@ export default function PageEffects() {
 
     // In-page anchors
     const onClick = (e: MouseEvent) => {
+      if (e.defaultPrevented) return; // e.g. #demo, handled by DemoModal
       const a = (e.target as Element | null)?.closest?.('a[href^="#"]');
       if (!a) return;
       const href = a.getAttribute('href') ?? '#';

@@ -30,6 +30,7 @@ Headline strings in `lib/content.ts` use `|` for a line break and `*…*` for th
 
 - Fill in the proof statement (`ABOUT` in `lib/content.ts`, marked TODO).
 - Add at least one metric to each case study (`FIELD`).
+- Connect the Request a Demo form to where leads should go (`app/api/demo/route.ts`, marked TODO). Right now submissions are only validated and logged.
 
 ## Deploy
 
